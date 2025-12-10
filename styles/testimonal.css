@@ -1,0 +1,124 @@
+.testimonial-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-inner {
+    display: flex;
+    align-items: center;
+    padding: 40px 24px;
+}
+
+.testimonial-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    box-shadow: 0px 5px 5px #18274B14;
+    border-radius: 20px;
+    margin-right: 29px;
+}
+
+.testimonial-item:last-child {
+    margin-right: 0;
+}
+
+.testimonoal-item_twocolored {
+    background-color: black;
+}
+
+.testimonoal-item_twocolored span {
+    color: white;
+}
+
+.testimonial-item-picture {
+    margin-bottom: 24px;
+}
+
+.testimonial-item-description {
+    position: relative;
+    font-size: 16px;
+    color: #404040;
+    margin-bottom: 50px;
+}
+
+.testimonial-item-description::before {
+    content: "";
+    position: absolute;
+    width: 50%;
+    background-color: black;
+    bottom: -20px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    height: 2px;
+    width: 120px;
+}
+
+.testimonoal-item-description_twocolored::before {
+    content: "";
+    position: absolute;
+    width: 50%;
+    background-color: white;
+    bottom: -20px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    height: 2px;
+    width: 120px;
+}
+
+.testimonial-item-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1F2326;
+    margin-bottom: 24px;
+}
+
+.testimonial-item-designer {
+    color: #71717A;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {
+    .testimonial-item-description {
+        font-size: 14px;
+    }
+
+    .testimonial-item-name {
+        font-size: 16px;
+    }
+
+    .testimonial-item-designer {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 992px) {
+    .testimonial-inner {
+        flex-direction: column;
+    }
+
+    .testimonial-item {
+        margin-bottom: 40px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-title {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .testimonial-title {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 320px) {}

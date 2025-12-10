@@ -1,0 +1,135 @@
+.experience {
+    background-color: black;
+}
+
+.experience-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 32px;
+    margin: 0 80px;
+}
+
+.experience-inner {
+    padding: 40px 24px;
+}
+
+.experience-title {
+    color: white;
+}
+
+.experience-item {
+    border: 1px solid #71717A;
+    border-radius: 10px;
+    margin-bottom: 32px;
+    padding: 30px 24px;
+}
+
+.experience-item-twocolored {
+    background-color: #27272A;
+}
+
+.experience-item:last-child {
+    margin-bottom: 0;
+}
+
+
+.experience-item-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 24px;
+}
+
+.experience-item-title {
+    display: flex;
+    align-items: center;
+}
+
+.experience-item-title svg {
+    margin-right: 30px;
+}
+
+.experience-item-title-span {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+
+}
+
+.experience-item-date {
+    font-weight: 600;
+    color: #D4D4D8;
+    font-size: 16px;
+}
+
+.experience-item-description {
+    color: #D4D4D8;
+    font-size: 16px;
+}
+
+
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {}
+
+@media (max-width: 992px) {
+    .experience-title {
+        font-size: 28px;
+    }
+
+    .experience-item-wrapper {
+        flex-direction: column;
+        align-items: normal;
+    }
+
+    .experience-item-title-span {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .experience-title {
+        font-size: 24px;
+    }
+
+    .experience-item-title-span {
+        font-size: 16px;
+    }
+
+    .experience-item-description {
+        font-size: 14px;
+    }
+
+    .experience-item-date {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+        .experience-title {
+        font-size: 18px;
+    }
+
+    .experience-item-title-span {
+        font-size: 12px;
+    }
+
+    .experience-item-description {
+        font-size: 10px;
+    }
+
+    .experience-item-date {
+        font-size: 10px;
+    }
+
+    .experience-item {
+    padding: 30px 18px;
+}
+
+}
+
+@media (max-width: 320px) {}

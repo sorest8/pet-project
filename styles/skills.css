@@ -1,0 +1,99 @@
+
+
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* .skills-title {
+    font-weight: 400;
+    margin-bottom: 20px;
+    font-size: 48px;
+    padding: 20px 0;
+} */
+
+.skills-inner {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px 72px;
+    padding: 20px 0;
+}
+
+.skills-item {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 4px;
+    padding: 24px;
+    cursor: pointer;
+}
+
+
+.skills-item-svg_twocolored path:first-child {
+    fill: black;
+}
+
+.skills-item-svg_twocolored path:last-child {
+    fill: white;
+}
+
+.skills-item:hover {
+    background-color: black;
+}
+
+.skills-item:hover svg{
+    fill: white;
+}
+
+.skills-item:hover .skills-item-svg_twocolored path:first-child {
+    fill: white;
+}
+
+.skills-item:hover .skills-item-svg_twocolored path:last-child{
+    fill: black;
+}
+
+.skills-item:hover {
+    color: white;
+    fill: white;
+}
+
+.skills-item:hover path{
+    fill: white;
+}
+
+.skills-item-svg {
+    margin-bottom: 32px;
+}
+
+.skills-item-name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+@media (max-width: 1400px) { 
+
+ }
+ 
+@media (max-width: 1200px) { 
+
+ }
+ 
+@media (max-width: 992px) { 
+
+ }
+
+@media (max-width: 768px) {
+
+ }
+
+@media (max-width: 480px) {
+
+ }
+
+ @media (max-width: 320px) {
+
+ }

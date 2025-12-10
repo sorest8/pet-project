@@ -1,0 +1,164 @@
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 24px 0;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.header-title_logo {
+    margin-right: 12px;
+}
+
+.header-title_logo img {
+    max-width: 23px;
+    max-height: 35px;
+    margin: 3px 8px;
+}
+
+.header-title_name {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.header-navigation {
+    display: flex;
+}
+
+.header-navigation ul {
+    display: flex;
+}
+
+.header-navigation li {
+    margin-right: 32px;
+    font-weight: 600;
+    font-size: 20px;
+    border-bottom: 2px solid transparent;
+}
+
+.header-navigation li:hover {
+    box-sizing: border-box;
+    border-bottom: 2px solid black;
+}
+
+.header-navigation :last-child {
+    margin-right: 0px;
+}
+
+.header-button {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    padding: 18px 0;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.header-button:hover {
+    background-color: white;
+    color: black;
+    stroke: black;
+}
+
+.header-button-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    margin: 0px 8px 0px 20px;
+}
+
+.header-button:hover span {
+    color: black;
+}
+
+.header-button:hover path {
+    stroke: black;
+}
+
+.header-button-img {
+    margin: 0px 20px 0px 0px;
+}
+
+.header-burger {
+    display: none;
+}
+
+
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {
+
+    .header-title_logo img {
+        max-width: 20px;
+        max-height: 32px;
+    }
+
+    .header-title_name {
+        font-size: 16px;
+    }
+
+    .header-navigation li {
+        font-size: 16px;
+    }
+
+    .header-button {
+        padding: 14px 0;
+    }
+
+    .header-button-text {
+        font-size: 16px;
+    }
+
+    .header-button-img img {
+        max-width: 16px;
+        max-height: 16px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .header {
+        justify-content: space-between;
+    }
+
+    .header-title_name {
+        font-size: 20px;
+    }
+
+    .header-title_logo img {
+        max-width: 23px;
+        max-height: 35px;
+    }
+
+    .header-navigation {
+        display: none;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .header-burger {
+        display: flex;
+        padding: 9px 5px;
+        background-color: white;
+    }
+
+    .header-burger img {
+        max-width: 27px;
+        max-height: 18px;
+    }
+}
+
+@media (max-width: 768px) {}
+
+@media (max-width: 480px) {}
+
+@media (max-width: 320px) {}

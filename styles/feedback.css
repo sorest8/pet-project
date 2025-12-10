@@ -1,0 +1,98 @@
+.feedback-container {
+    display: flex;
+    align-items: center;
+}
+
+.feedback-left {
+    padding: 20px 0 20px 32px;
+    display: flex;
+    flex-direction: column;
+    max-width: 43%;
+    width: 100%;
+    margin-right: 108px;
+
+}
+
+.feedback-form-item {
+    margin-bottom: 20px;
+}
+
+.feedback-form-item ::placeholder {
+    font-size: 16px;
+}
+
+
+/* rows="4" cols="47" */
+.feedback-form-item textarea {
+    font-size: 16px;
+    padding: 18px 24px;
+    border: 1px solid black;
+    border-radius: 2px;
+}
+
+.feedback-form-item textarea::placeholder {
+    font-size: 16px;
+}
+
+
+
+.feedback-form-item input {
+    padding: 18px 24px;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 4px;
+
+}
+
+.feedback-form-bottom {
+    display: flex;
+
+}
+
+.feedback-form-btn {
+    padding: 16px 20px;
+    color: white;
+    background-color: black;
+    margin-right: 24px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.feedback-right {
+    padding-right: 32px;
+}
+
+.feedback-right-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.feedback-right-title {
+    font-size: 48px;
+    font-weight: 800;
+    padding: 0;
+}
+
+.feedback-right-title span {
+    font-weight: 800;
+    -webkit-text-stroke: 3px #000;
+    color: transparent;
+}
+
+.feedback-right-description {
+    font-size: 16px;
+    color: #71717A;
+    margin-bottom: 40px;
+}
+
+.feedback-right-mail {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.feedback-right-number {
+    font-size: 28px;
+    font-weight: 600;
+}
